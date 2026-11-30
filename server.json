@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RLouw/company-jobs-lookup",
+  "title": "Company job lookup (ATS)",
+  "description": "Look up a company's open jobs from Greenhouse, Lever, Ashby, Workable, or SmartRecruiters.",
+  "version": "0.1.2",
+  "websiteUrl": "https://apify.com/attentive_sunshine_2r9/company-jobs-lookup",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-jobs-lookup",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as a Bearer token (from Console \u2192 Settings \u2192 API & Integrations). The hosted MCP server also supports OAuth.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/RLouw/company-jobs-lookup-mcp",
+    "source": "github",
+    "id": "1478369765"
+  }
+}
