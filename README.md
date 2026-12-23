@@ -6,6 +6,8 @@ Remote MCP metadata for looking up a company's open jobs from Greenhouse, Lever,
 
 - [Apify Store listing](https://apify.com/attentive_sunshine_2r9/company-jobs-lookup)
 - Remote MCP endpoint: `https://mcp.apify.com/?tools=attentive_sunshine_2r9/company-jobs-lookup`
+- [Landing page for both MCP servers](https://company-data-mcp.vercel.app/)
+- [Glama listing](https://glama.ai/mcp/connectors/io.github.RLouw/company-jobs-lookup)
 
 ## Authentication
 
